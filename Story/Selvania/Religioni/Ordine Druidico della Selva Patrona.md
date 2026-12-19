@@ -3,13 +3,14 @@ Credenti:
 Struttura: Politeista
 Esponente Massimo: Concilio di Tradulia
 ---
+#religion
 # Overview
 L'Ordine Druidico della Selva Patrona può essere considerata la prima Religione reale del continente di Selvania, non si sa se è la prima religione del Mondo, però si dice che prima del mondo vi era già. 
 
 Come ordine religioso si tratta di uno dei più sviluppati nel mondo moderno e viene visto molto aperto a tutte le altre religione e/o culti.
 La principale demografica di credenti ovviamente è druidica di razza elfica e umana, con una parte di orchi e mezzi orchi.
 
-# Storia
+# History
 L'Ordine Nasce a Tradulia, con una tribù di elfi druidi che parlava con la natura, ed essa rispondeva. Hanno iniziato a parlare con il primo dio, **Garrugh**, dio degli alberi e della natura. 
 
 Leggenda narra che Garrugh gli diede il potere ai druidi di interagire con la natura sotto e soprastante tramite la magia e la parola.
@@ -26,9 +27,10 @@ Loro salirono e la dea li portò fino ad un continente non troppo distante, quel
 
 Dopo tutto questo gli dei dissero un'ultima cosa a quel gruppo di druidi:
 
-"*ricordatevi che non ci siamo solo noi, ma dovete ringraziare per tutto il creato e soprattutto dovete ringraziare per la ***vita***".
+> *"ricordatevi che soli non siamo, ma ringraziare dovete per tutto il creato, dovute preghiere vi sono per la **vita**."*
 
-# Sacramenti
+
+# Sacraments
 I principali sacramenti dell'ordine sono:
 
 - La preghiera agli dei quando ci si trova nei loro luoghi o si osservano tali, in segno di ringraziamento
@@ -38,7 +40,7 @@ I principali sacramenti dell'ordine sono:
 
 I credenti dell'ordine tendono a vivere in società auto organizzate ma comunque che rispondo al bene di tutti coloro che si ha vicini.
 
-# Regole
+# Rules
 Tra le regole scritte più avanti dai credenti vi sono:
 
 - Non uccidere
@@ -50,7 +52,7 @@ Tra le regole scritte più avanti dai credenti vi sono:
 - Non distruggere il creato
 - Rispetta tutto e tutti
 
-# Calendario
+# Calendar
 Il calendario dell'Ordine Druidico è il **Sacratis Poliedris** ed è strutturato in:
 
 - 400 giorni l'anno

@@ -1,10 +1,11 @@
 ---
 Population: "0"
-Religion:
+Religion: "[[Ordine Druidico della Selva Patrona]]"
 Ruler:
 Political System:
 Economy:
 Allies:
 Enemies:
 ---
-L'Impero della Selva Patrona è un impero di **druidi**, che comunicando con la natura hanno formato nel sud di Selvania
+#nation
+L'Impero della Selva Patrona è un impero di **druidi**, che comunicando con la natura hanno formato nel sud di [[Selvania]] una 

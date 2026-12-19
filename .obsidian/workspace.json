@@ -4,31 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "31c5ecc19c63b61f",
+        "id": "d6c83a568715e8d1",
         "type": "tabs",
         "children": [
           {
-            "id": "55a78d9780344216",
+            "id": "9095973c79ac9433",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Geography/Maps/Religioni.excalidraw.md"
+                "file": "Story/Selvania/Città Libera di Marinidia.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Religioni.excalidraw"
-            }
-          },
-          {
-            "id": "ce51dedf3fa226db",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Geography/Maps/Religioni.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Religioni.excalidraw"
+              "icon": "lucide-file",
+              "title": "Città Libera di Marinidia"
             }
           }
         ]
@@ -65,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#nation",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -241,44 +231,45 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "55a78d9780344216",
+  "active": "9095973c79ac9433",
   "lastOpenFiles": [
-    "Geography/Maps/Mappa.excalidraw.md",
-    "Geography/Islands/Tradulia.md",
-    "Geography/Islands/Perania.md",
+    "Story/Selvania/Religioni/Campidianesimo.md",
+    "Story/Selvania/Religioni/Chiesa di Golomoth.md",
+    "Story/Selvania/Religioni/Ordine Druidico della Selva Patrona.md",
+    "Story/Selvania/Contadia.md",
+    "Story/Selvania/Federazione Libera delle Persone di Corenilia.md",
+    "Story/Selvania/Impero della Selva Patrona.md",
+    "Story/Solicus/Lontano Nord/Città-Stato delle Persone Libere di Pergamia.md",
+    "Story/Solicus/Lontano Nord/Territorio dei Cultisti Liberi.md",
+    "Story/Solicus/Lontano Nord/Principato di Feins.md",
+    "Story/Solicus/Lontano Nord/Ducato di Wafordia.md",
+    "Story/Solicus/Lontano Nord/Repubblica di Salò.md",
+    "Story/Solicus/Lontano Nord/Ducato di Soleria.md",
+    "Story/Solicus/Lontano Nord/Ducato di Pergamia.md",
+    "Story/Solicus/Lontano Nord/Ducato di Partonia.md",
+    "Story/Solicus/Lontano Nord/Ducato di Fordilia.md",
+    "Story/Solicus/Lontano Nord/Ducato di Cleone.md",
+    "Story/Solicus/Lontano Nord/Ducato di Ber.md",
     "Geography/Islands/Lunas Tiruli.md",
+    "Geography/Islands/Jorsia.md",
+    "Geography/Islands/Perania.md",
+    "Geography/Islands/Tradulia.md",
     "Geography/Continents/Solicus.md",
     "Geography/Continents/Selvania.md",
-    "Miscellaneous/D.M. stuff.md",
-    "Miscellaneous/Palel gay.md",
-    "Story/Selvania/Città Libera di Marinidia.md",
-    "Geography/Maps/Religioni.excalidraw.md",
-    "Story/Selvania/Religioni/Ordine Druidico della Selva Patrona.md",
+    "Geography/Maps/Mappa.excalidraw.md",
+    "Story/Selvania/Regno del Dürmondt.md",
+    "Story/Selvania/Dominio Autonomo del Potam.md",
+    "Story/Solicus/Religioni",
     "Arvileia 2026-10-28-21-52.svg",
-    "README.md",
-    "Drawing 2026-10-29 09.53.06.excalidraw.md",
     "File vault",
-    "palle.md",
     "home/spazzolino/Documents/D&D_World",
     "home/spazzolino/Documents",
     "home/spazzolino",
     "home",
     "Geography/Continents",
-    "Template/Sessione.md",
     "Template",
-    "Story/Selvania/Impero della Selva Patrona.md",
-    "Story/Solicus/Lontano Nord/Città-Stato delle Persone Libere di Pergamia.md",
-    "Story/Solicus/Gran Ducato di Malania.md",
-    "Story/Solicus/Giunta Militare dei Credenti di Khan.md",
-    "Story/Solicus/Lontano Nord/Territorio dei Cultisti Liberi.md",
-    "Story/Solicus/Lontano Nord/Repubblica di Salò.md",
-    "Story/Solicus/Lontano Nord/Principato di Feins.md",
-    "Story/Solicus/Lontano Nord/Ducato di Wafordia.md",
-    "Story/Solicus/Lontano Nord/Ducato di Soleria.md",
-    "Story/Solicus/Lontano Nord/Ducato di Pergamia.md",
     "Story/Solicus/Religioni",
     "Story/Selvania/Religioni",
-    "Geography/Islands",
     "atlas-vtt/assets/thumbnails/Occultist_1793201758130_44cyzo-0657ca6c.webp",
     "atlas-vtt/assets/thumbnails/Assassin_1793201758124_zukrfv-c7e582a3.webp",
     "atlas-vtt/assets/thumbnails/Knight_1793201758118_458hva-4b04ef32.webp",

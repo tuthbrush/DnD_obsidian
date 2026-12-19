@@ -1,9 +1,13 @@
 ---
 Population: "0"
-Religion:
+Religion: "[[Campidianesimo]]"
 Ruler:
 Political System:
 Economy:
 Allies:
 Enemies:
 ---
+#nation
+# Overview
+
+# History

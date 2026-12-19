@@ -1,9 +1,10 @@
 ---
 Population: "0"
-Religion:
+Religion: "[[Falsiam]]"
 Ruler:
 Political System:
 Economy:
 Allies:
 Enemies:
 ---
+#nation 
